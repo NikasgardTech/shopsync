@@ -1,0 +1,44 @@
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.AssemblyReference.cache
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.Formload.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.Formgotpassword.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormLogin.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormMain.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormReport.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlBrand.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlCategory.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlDashboard.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlOrder.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlProduct.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlReport.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.Properties.Resources.resources
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.GenerateResource.cache
+C:\Users\sivakumar\Music\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.CoreCompileInputs.cache
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.Formload.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.Formgotpassword.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormLogin.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormMain.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormReport.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlBrand.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlCategory.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlDashboard.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlOrder.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlProduct.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlReport.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.Properties.Resources.resources
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.GenerateResource.cache
+C:\Users\sivakumar\OneDrive\文档\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.CoreCompileInputs.cache
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.AssemblyReference.cache
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.Formload.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.Formgotpassword.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormLogin.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormMain.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.FormReport.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlBrand.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlCategory.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlDashboard.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlOrder.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlProduct.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.pal.UserControlReport.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer_shop_management.Properties.Resources.resources
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.GenerateResource.cache
+D:\s\Computer shop managemen(final)t\Computer shop management\Computer shop management\obj\Debug\Computer shop management.csproj.CoreCompileInputs.cache
